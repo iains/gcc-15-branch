@@ -186,6 +186,7 @@ see the files COPYING3 and COPYING.RUNTIME respectively.  If not, see
 
 #ifdef L_cas
 
+	HIDDEN (ASMNAME (NAME(cas)))
 ENTRY (ASMNAME (NAME(cas)))
 	JUMP_IF_NOT_LSE	8f
 
@@ -249,6 +250,7 @@ ENDm ASMNAME (NAME(cas))
 # define SWP	.inst 0x38208020 + B + N
 #endif
 
+	HIDDEN (ASMNAME (NAME (swp)))
 ENTRY (ASMNAME (NAME (swp)))
 	JUMP_IF_NOT_LSE	8f
 
@@ -293,6 +295,7 @@ ENDm ASMNAME (NAME (swp))
 # define LDOP	.inst 0x38200020 + OPN + B + N
 #endif
 
+	HIDDEN (ASMNAME (NAME (LDNM)))
 ENTRY (ASMNAME (NAME (LDNM)))
 	JUMP_IF_NOT_LSE	8f
 
